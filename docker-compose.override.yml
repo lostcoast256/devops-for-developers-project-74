@@ -1,0 +1,8 @@
+services:
+  app:
+    image: devops-for-developers-project-74-app:latest
+    volumes:
+      - "./app:/app/"
+    command: make dev
+    ports:
+      - "8080:8080"

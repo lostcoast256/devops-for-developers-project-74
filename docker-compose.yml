@@ -1,6 +1,5 @@
 services:
   app:
-    image: node:26
+    build: .
     volumes:
-       - "app/:app/"
-
+      - "./app:/app"

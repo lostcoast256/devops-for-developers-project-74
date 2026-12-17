@@ -1,0 +1,8 @@
+services:
+  app:
+    image: app-app:latest
+    volumes:
+      - "./:/app/"
+    command: make dev
+    ports:
+      - "8080:80"
