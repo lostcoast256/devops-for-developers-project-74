@@ -1,5 +1,8 @@
 services:
   app:
+    build:
+      context: .
+      dockerfile: Dockerfile.production
     image: devops-for-developers-project-74-app:latest
     volumes:
       - "./app:/app/"
